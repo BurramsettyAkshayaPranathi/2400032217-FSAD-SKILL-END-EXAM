@@ -1,0 +1,9 @@
+CREATE DATABASE IF NOT EXISTS fsadendexam;
+USE fsadendexam;
+
+CREATE TABLE IF NOT EXISTS restaurant (
+    id INT PRIMARY KEY AUTO_INCREMENT,
+    name VARCHAR(100) NOT NULL,
+    status VARCHAR(30) NOT NULL,
+    restaurant_date VARCHAR(20) NOT NULL
+);
